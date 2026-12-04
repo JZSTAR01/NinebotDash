@@ -34,7 +34,7 @@ struct ExternalControllerSettingsView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        CompatNavigationStack {
             Form {
                 enableAndKindSection
                 if cfg.enabled {
@@ -190,7 +190,7 @@ struct ExternalControllerSettingsView: View {
                 .disabled(!cfg.isDeviceConfigured && !controller.isControllerActive)
             }
 
-            LabeledContent("仪表当前车速来源", value: speedSourceName)
+            CompatLabeledContent("仪表当前车速来源", value: speedSourceName)
 
             if controller.controllerState.isConnected {
                 let t = controller.controllerTelemetry
@@ -575,7 +575,7 @@ private struct ExternalControllerScannerSheet: View {
     }
 
     var body: some View {
-        NavigationStack {
+        CompatNavigationStack {
             List {
                 Toggle("显示未识别的设备", isOn: $showAllDevices)
                 if visibleDevices.isEmpty {

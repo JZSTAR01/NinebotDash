@@ -198,7 +198,7 @@ jobs:
           ls -lh release-assets/
           NOTES_FILE="RELEASE_NOTES.md"
           if [[ ! -f "${NOTES_FILE}" ]]; then
-            printf '## NinebotDash %s (Build %s)\n\n适用于九号全彩 TFT 仪表的自定义运动仪表投屏工具（iOS 16.0+ 未签名 IPA & Android 8.0+ APK）。\n' "${RELEASE_TAG}" "${BUILD}" > "${NOTES_FILE}"
+            printf '## NinebotDash %s (Build %s)\n\n适用于九号全彩 TFT 仪表的自定义运动仪表投屏工具（iOS 15.0+ 未签名 IPA & Android 8.0+ APK）。\n' "${RELEASE_TAG}" "${BUILD}" > "${NOTES_FILE}"
           fi
 
           ASSETS=(

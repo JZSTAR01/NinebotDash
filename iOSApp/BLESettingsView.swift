@@ -50,7 +50,7 @@ struct BLESettingsView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        CompatNavigationStack {
             switch page {
             case .pairing:
                 BLEOneClickPairingScanner(
@@ -756,7 +756,7 @@ private struct BLEScannerSheet: View {
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        NavigationStack {
+        CompatNavigationStack {
             List {
                 if controller.discoveredBLEDevices.isEmpty {
                     HStack(spacing: 10) {

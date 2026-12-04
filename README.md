@@ -16,7 +16,7 @@
     <a href="#fluxcluster-流光座舱引擎">
       <img src="https://img.shields.io/badge/Engine-FluxCluster%20HMI-8b5cf6?style=flat-square" alt="FluxCluster HMI Engine" />
     </a>
-    <img src="https://img.shields.io/badge/iOS-16.0%2B%20(IPA)-10b981?style=flat-square" alt="iOS 16.0+" />
+    <img src="https://img.shields.io/badge/iOS-15.0%2B%20(IPA)-10b981?style=flat-square" alt="iOS 15.0+" />
     <img src="https://img.shields.io/badge/Android-8.0%2B%20(APK)-3ddc84?style=flat-square" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/BLE-Read--Only%20V2-38bdf8?style=flat-square" alt="BLE Read-Only V2" />
     <a href="LICENSE">

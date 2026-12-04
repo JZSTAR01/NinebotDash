@@ -107,6 +107,7 @@
 		AB6211C718258E2F342F823C /* ThemeGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D026DF07C95BC7B94A104028 /* ThemeGalleryView.swift */; };
 		C7441443747F15F1DDA48A5D /* UpdateNotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 905EA5CC6F584A46D8AD7419 /* UpdateNotificationManager.swift */; };
 		93DA970B8EDD453989F028BA /* WhatsNewOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A406D97FDD7ECA83E8210B28 /* WhatsNewOverlayView.swift */; };
+		58C9034A72A72A8DD0529B11 /* iOS15Compat.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1866CC020EE92CBF6EB2EA6 /* iOS15Compat.swift */; };
 		3031ADB979A93902E1316527 /* firefly_body.png in Resources */ = {isa = PBXBuildFile; fileRef = B0E678EC464672DCB07721E5 /* firefly_body.png */; };
 		9336168CAACA0C9FFF0F4693 /* firefly_hair_back.png in Resources */ = {isa = PBXBuildFile; fileRef = C281762A6137B5D4A7394D80 /* firefly_hair_back.png */; };
 		50323F5F05C035838E9E5B9D /* firefly_head_closed.png in Resources */ = {isa = PBXBuildFile; fileRef = 1345EFBBE3AE25EDF0BE31A7 /* firefly_head_closed.png */; };
@@ -223,6 +224,7 @@
 		D026DF07C95BC7B94A104028 /* ThemeGalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ThemeGalleryView.swift"; path = "iOSApp/ThemeGalleryView.swift"; sourceTree = "<group>"; };
 		905EA5CC6F584A46D8AD7419 /* UpdateNotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UpdateNotificationManager.swift"; path = "iOSApp/UpdateNotificationManager.swift"; sourceTree = "<group>"; };
 		A406D97FDD7ECA83E8210B28 /* WhatsNewOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "WhatsNewOverlayView.swift"; path = "iOSApp/WhatsNewOverlayView.swift"; sourceTree = "<group>"; };
+		A1866CC020EE92CBF6EB2EA6 /* iOS15Compat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "iOS15Compat.swift"; path = "iOSApp/iOS15Compat.swift"; sourceTree = "<group>"; };
 		B0E678EC464672DCB07721E5 /* firefly_body.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "firefly_body.png"; path = "Sources/NinebotDashCore/Resources/Firefly/firefly_body.png"; sourceTree = "<group>"; };
 		C281762A6137B5D4A7394D80 /* firefly_hair_back.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "firefly_hair_back.png"; path = "Sources/NinebotDashCore/Resources/Firefly/firefly_hair_back.png"; sourceTree = "<group>"; };
 		1345EFBBE3AE25EDF0BE31A7 /* firefly_head_closed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "firefly_head_closed.png"; path = "Sources/NinebotDashCore/Resources/Firefly/firefly_head_closed.png"; sourceTree = "<group>"; };
@@ -378,6 +380,7 @@
 				D026DF07C95BC7B94A104028 /* ThemeGalleryView.swift */,
 				905EA5CC6F584A46D8AD7419 /* UpdateNotificationManager.swift */,
 				A406D97FDD7ECA83E8210B28 /* WhatsNewOverlayView.swift */,
+				A1866CC020EE92CBF6EB2EA6 /* iOS15Compat.swift */,
 			);
 			name = iOSApp;
 			sourceTree = "<group>";
@@ -570,6 +573,7 @@
 				AB6211C718258E2F342F823C /* ThemeGalleryView.swift in Sources */,
 				C7441443747F15F1DDA48A5D /* UpdateNotificationManager.swift in Sources */,
 				93DA970B8EDD453989F028BA /* WhatsNewOverlayView.swift in Sources */,
+				58C9034A72A72A8DD0529B11 /* iOS15Compat.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -586,7 +590,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -606,7 +610,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_VERSION = 5.0;
@@ -622,7 +626,7 @@
 				CURRENT_PROJECT_VERSION = 27;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = iOSApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -644,7 +648,7 @@
 				CURRENT_PROJECT_VERSION = 27;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = iOSApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

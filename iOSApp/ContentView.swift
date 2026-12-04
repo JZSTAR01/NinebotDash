@@ -415,7 +415,7 @@ struct ContentView: View {
             .padding(.top, 4)
             .padding(.bottom, 12)
         }
-        .scrollIndicators(.hidden)
+        .compatHideScrollIndicators()
         .background(
             GeometryReader { geo in
                 Color.clear
@@ -1062,8 +1062,8 @@ private struct SectionHeader<Trailing: View>: View {
         HStack {
             Text(title)
                 .font(.footnote.weight(.semibold))
-                .foregroundStyle(DS.textSecondary)
                 .tracking(0.5)
+                .foregroundStyle(DS.textSecondary)
             Spacer()
             trailing
         }
@@ -1681,7 +1681,7 @@ private struct WelcomeNoticeOverlay: View {
                 .padding(.horizontal, 20)
                 .padding(.vertical, 36)
             }
-            .scrollIndicators(.hidden)
+            .compatHideScrollIndicators()
         }
     }
 }
@@ -1752,7 +1752,7 @@ private struct SettingsSheet: View {
     @State private var copiedURLHint = false
 
     var body: some View {
-        NavigationStack {
+        CompatNavigationStack {
             Form {
                 Section("面板外观") {
                     Picker("面板外观", selection: $appearance) {
@@ -1906,7 +1906,7 @@ private struct SettingsSheet: View {
                             )
                         }
                         if let detected = controller.detectedDashboardWiFi {
-                            LabeledContent("已检测到仪表 Wi-Fi", value: detected.gatewayIP)
+                            CompatLabeledContent("已检测到仪表 Wi-Fi", value: detected.gatewayIP)
                                 .font(.caption.monospacedDigit())
                         }
                     }
@@ -2113,7 +2113,7 @@ private struct SettingsSheet: View {
                 }
 
                 Section("关于") {
-                    LabeledContent("版本", value: controller.appVersionLabel)
+                    CompatLabeledContent("版本", value: controller.appVersionLabel)
                     Button {
                         if controller.isUpdateAvailable {
                             let target = AppUpdateChecker.sanitizedReleaseURL(controller.latestReleaseInfo?.releaseURL)
@@ -2150,15 +2150,16 @@ private struct SettingsSheet: View {
                         action: onOpenWhatsNew
                     )
                     SettingsNavRow(title: "免费声明与使用步骤", icon: "info.circle", tint: DS.amber, action: onOpenWelcomeNotice)
-                    LabeledContent("本机地址", value: controller.localIP)
+                    CompatLabeledContent("本机地址", value: controller.localIP)
                 }
             }
             .navigationTitle("设置")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
-                    Button("完成") { dismiss() }
-                        .fontWeight(.semibold)
+                    Button { dismiss() } label: {
+                        Text("完成").fontWeight(.semibold)
+                    }
                 }
             }
         }
@@ -2214,7 +2215,7 @@ private struct BikeLaunchAutomationView: View {
                 Text("打开「快捷指令 → 自动化」轻点 +，选择「蓝牙」，选中车辆的媒体控制蓝牙并设为「连接时」触发。")
             }
             Section("添加打开 App 的操作") {
-                Text("在 iOS 17 及以上建议选择「立即运行」（iOS 16 需轻点通知确认）。添加「打开 NinebotDash」操作并保存；自签安装包若暂时搜不到该操作，可直接选用系统自带的「打开 App → NinebotDash」。")
+                Text("在 iOS 17 及以上建议选择「立即运行」（iOS 15 / 16 需轻点通知确认）。添加「打开 NinebotDash」操作并保存；iOS 15 或自签安装包若搜不到该操作，可直接选用系统自带的「打开 App → NinebotDash」。")
             }
             Section("备用：改用仪表 Wi-Fi 触发") {
                 Text("如果未配对媒体控制蓝牙或在列表中找不到车辆，可将触发条件改为「无线局域网」，选择加入仪表 Wi-Fi 时运行。")

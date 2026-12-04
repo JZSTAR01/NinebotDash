@@ -3,10 +3,14 @@
 // Licensed under the GNU General Public License v3.0 with additional terms under Section 7 (see NOTICE).
 
 #if os(iOS)
+#if canImport(AppIntents)
 import AppIntents
+#endif
 import Darwin
 import SwiftUI
 
+#if canImport(AppIntents)
+@available(iOS 16.0, *)
 struct OpenNinebotDashIntent: AppIntent {
     static var title: LocalizedStringResource = "打开 NinebotDash"
     static var description = IntentDescription("打开 NinebotDash，配合系统「快捷指令」实现上车自动拉起 App。")
@@ -21,6 +25,7 @@ struct OpenNinebotDashIntent: AppIntent {
         .result()
     }
 }
+#endif
 
 @main
 struct NinebotDashApp: App {
